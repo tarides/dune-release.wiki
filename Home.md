@@ -4,6 +4,7 @@ Welcome to the dune-release wiki!
 
 We have a videoconference meeting every two week. You can find the meeting notes here:
 
+- [02/09/2020](dev-meeting-20200902)
 - [19/08/2020](dev-meeting-20200819)
 - [05/08/2020](dev-meeting-20200805)
 - [22/07/2020](dev-meeting-20200722)
