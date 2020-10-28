@@ -24,4 +24,6 @@ Nathan worked on fixing the CI. It was broken for two reasons:
 He simplified the cram tests and as a side effect they don't need network access anymore. It turns out that they were requiring network access even though they were only running in `--dry-run` mode so we still need to fix this bug but it won't bother us in the CI for now.
 He also added upper bounds on the opam libraries we need. This temporary, we'll wait for the opam release to reach a more stable state before looking into how we deal with 2.0 and 2.1 compatibility. Hopefully we'll have released `dune-release.2.0.0` and thus dropped support for opam 1.2 by then so we only have to support a thin range of opam versions.
 
+We also discussed some changes in the opam 2.1 API discovered by @kit-ty-kate. The function we use to generate the opam file updated with the `url` field will no longer drop comments in 2.1. @rjbou is making sure the API will provide a way to preserve the current dune-release behaviour when opam 2.1 is released.
+
 On a side note, Rudi was happy with the submodules support, this has now been merged. The draft release is the last feature we need before cutting our last 1.x release!
