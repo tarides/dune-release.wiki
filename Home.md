@@ -3,7 +3,7 @@ Welcome to the dune-release wiki!
 ## Dev meetings
 
 We have a videoconference meeting every two week. You can find the meeting notes here:
-
+- [12/01/2022](dev-meeting-20220112)
 - [25/11/2021](dev-meeting-20211125)
 - [20/10/2021](dev-meeting-20211020)
 - [06/10/2021](dev-meeting-20211006)
